@@ -1,26 +1,89 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+* {
+  margin: 0;
+  padding: 0;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background-color: #e7e7e3 !important;
+  width: 100%;
+}
+
+.container {
+  padding: 0 50px;
+}
+
+/* FONTS */
+
+.font-12{
+  font-size: 12px;
+}
+.font-14{
+  font-size: 14px;
+}
+.font-16{
+  font-size: 16px;
+}
+.font-20{
+  font-size: 20px;
+}
+.font-24{
+  font-size: 24px;
+}
+.font-36{
+  font-size: 36px;
+}
+.font-48{
+  font-size: 48px;
+}
+.font-74{
+  font-size: 74px;
+}
+.font-223{
+  font-size: 223.5px;
+}
+
+
+/* COLORS */
+.blue{
+  color: rgba(74, 105, 226, 1);
+}
+
+.dark_grey{
+  color: rgba(35, 35, 33, 1);
+}
+
+.yellow{
+  color: rgba(255, 165, 47, 1);
+}
+
+/* WEIGHT */
+
+.weight-100{
+  font-weight: 100;
+}
+.weight-200{
+  font-weight: 200;
+}
+.weight-300{
+  font-weight: 300;
+}
+.weight-400{
+  font-weight: 400;
+}
+.weight-500{
+  font-weight: 500;
+}
+.weight-600{
+  font-weight: 600;
+}
+.weight-700{
+  font-weight: 700;
+}
+.weight-800{
+  font-weight: 800;
+}
+.weight-900{
+  font-weight: 900;
 }
